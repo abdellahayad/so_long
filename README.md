@@ -2,6 +2,10 @@
 
 A small 2D game in C using the MiniLibX graphics library, built as part of the 42 curriculum at 1337. The player collects every item on the map, then reaches the exit.
 
+![so_long gameplay](docs/demo.gif)
+
+*Collecting every key, then reaching the exit on maps/map.ber*
+
 ## Features
 
 - Map loading from `.ber` files
